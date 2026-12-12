@@ -1,0 +1,18 @@
+---
+layout: base
+title: Blog
+description: Notes on open source, scientific Python and performance.
+---
+<section class="list">
+  <p class="eyebrow">Blog</p>
+  <h1>Notes on open source and performance</h1>
+  <ul>
+  {% for post in site.posts %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <span class="eyebrow">{{ post.date | date: "%-d %B %Y" }}</span>
+      {% if post.description %}<p>{{ post.description }}</p>{% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+</section>
