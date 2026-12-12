@@ -1,0 +1,11 @@
+title: Shreyash Singh
+description: Notes on open source, scientific Python and performance.
+url: https://shreyashsinghegi2-oss.github.io
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+permalink: /blog/:year/:month/:day/:title/
+exclude:
+  - README.md
